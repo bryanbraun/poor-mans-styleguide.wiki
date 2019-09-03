@@ -215,12 +215,10 @@ for (i = 0; i < divs.length; ++i) {
 <h1 id="form-elements">Form Elements</h1>
 
 <p>The Fieldset:</p>
-<fieldset>
   <legend>Legend</legend>
 
   <p>The Form:</p>
 
-  <form>
     <p><label for="text_field">Text Field:</label><br />
       <input type="text" id="text_field" />
     </p>
@@ -354,6 +352,3 @@ for (i = 0; i < divs.length; ++i) {
       <input class="button" type="reset" value="Clear" />
       <input class="button" type="submit" value="Submit" />
     </p>
-  </form>
-
-</fieldset>
